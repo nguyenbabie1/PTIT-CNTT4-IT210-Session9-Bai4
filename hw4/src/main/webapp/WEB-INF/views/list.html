@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Shop</th>
+        <th>Description</th>
+    </tr>
+
+    <tr th:each="r : ${list}">
+        <td th:text="${r.fullName}"></td>
+        <td th:text="${r.email}"></td>
+        <td th:text="${r.shopName}"></td>
+        <td th:text="${r.description}"></td>
+    </tr>
+</table>
+
+<a th:href="@{/restaurant/step1}">Đăng ký mới</a>
+</body>
+</html>
